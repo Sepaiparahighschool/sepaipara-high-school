@@ -4,13 +4,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sepaipara High School | Picnic 2027</title>
+<title>Sepaipara High School - Picnic 2027</title>
 
 <style>
 * {
+  box-sizing: border-box;
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
 }
 
 body {
@@ -22,96 +22,130 @@ body {
 header {
   background: #146c78;
   color: white;
-  padding: 22px 15px;
   text-align: center;
+  padding: 25px 12px;
 }
 
 .logo {
-  font-size: 38px;
-  margin-bottom: 8px;
+  font-size: 40px;
 }
 
 header h1 {
-  font-size: 23px;
-}
-
-header p {
-  margin-top: 8px;
-  font-size: 14px;
+  font-size: 24px;
+  margin: 8px;
 }
 
 nav {
-  background: #ffffff;
-  padding: 14px;
+  background: white;
+  padding: 15px 5px;
   text-align: center;
-  box-shadow: 0 2px 8px #0001;
 }
 
 nav a {
   color: #146c78;
   text-decoration: none;
-  margin: 0 9px;
+  margin: 0 8px;
   font-weight: bold;
-  font-size: 13px;
 }
 
 .hero {
-  background: linear-gradient(135deg, #146c78, #183e68);
+  background: linear-gradient(135deg,#146c78,#183e68);
   color: white;
   text-align: center;
-  padding: 65px 20px;
+  padding: 65px 18px;
 }
 
 .hero h2 {
   font-size: 32px;
-  margin-bottom: 15px;
+  margin-bottom: 18px;
 }
 
 .hero p {
-  font-size: 16px;
-  line-height: 1.7;
+  line-height: 1.8;
 }
 
 .btn {
   display: inline-block;
-  margin-top: 25px;
-  padding: 13px 27px;
   background: #ffc857;
   color: #183047;
+  padding: 14px 25px;
+  border: none;
+  border-radius: 8px;
   text-decoration: none;
   font-weight: bold;
-  border-radius: 8px;
+  margin-top: 20px;
+  cursor: pointer;
 }
 
 section {
-  padding: 35px 18px;
+  padding: 35px 15px;
   text-align: center;
 }
 
 section h2 {
   color: #146c78;
-  margin-bottom: 20px;
+  margin-bottom: 22px;
 }
 
 .card {
   background: white;
-  padding: 24px;
-  margin: 12px auto;
-  max-width: 450px;
-  border-radius: 12px;
-  box-shadow: 0 3px 15px #00000010;
+  max-width: 480px;
+  margin: auto;
+  padding: 25px 18px;
+  border-radius: 13px;
+  box-shadow: 0 3px 15px #00000012;
 }
 
-.card p {
-  line-height: 1.9;
+.form-group {
+  text-align: left;
+  margin-bottom: 17px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 7px;
+  font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ccd5dd;
+  border-radius: 7px;
+  font-size: 16px;
+  background: white;
+}
+
+.form-group textarea {
+  min-height: 85px;
+}
+
+.submit-btn {
+  width: 100%;
+  background: #146c78;
+  color: white;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.note {
+  font-size: 13px;
+  color: #667;
+  margin-top: 12px;
+  line-height: 1.6;
 }
 
 footer {
   background: #183047;
   color: white;
   text-align: center;
-  padding: 23px 12px;
-  font-size: 14px;
+  padding: 22px 10px;
 }
 </style>
 </head>
@@ -128,7 +162,7 @@ footer {
   <a href="#home">Home</a>
   <a href="#about">About</a>
   <a href="#event">Event</a>
-  <a href="#contact">Contact</a>
+  <a href="#registration">Register</a>
 </nav>
 
 <div class="hero" id="home">
@@ -137,7 +171,9 @@ footer {
     পুরোনো স্মৃতি, নতুন আনন্দ<br>
     একসাথে মিলিত হই আমাদের প্রিয় স্কুলে।
   </p>
-  <a href="#event" class="btn">Explore Event</a>
+  <a href="#registration" class="btn">
+    Registration Now
+  </a>
 </div>
 
 <section id="about">
@@ -146,8 +182,8 @@ footer {
     <p>
       Welcome to Sepaipara High School.
       আমাদের প্রিয় স্কুলের সকল প্রাক্তন
-      ও বর্তমান শিক্ষার্থীদের নিয়ে
-      আয়োজন হতে যাচ্ছে Alumni Picnic 2027।
+      শিক্ষার্থীদের নিয়ে আয়োজন হতে যাচ্ছে
+      Alumni Reunion & Picnic 2027।
     </p>
   </div>
 </section>
@@ -159,23 +195,79 @@ footer {
     <p>📅 Date: Coming Soon</p>
     <p>📍 Venue: Coming Soon</p>
     <p>🎓 Organizer: Sepaipara High School</p>
-    <a href="#contact" class="btn">Registration Coming Soon</a>
   </div>
 </section>
 
-<section id="contact">
-  <h2>Contact Us</h2>
+<section id="registration">
+  <h2>🎓 Alumni Registration</h2>
+
   <div class="card">
-    <p>Sepaipara High School</p>
-    <p>Alumni Picnic 2027</p>
-    <p>Contact details will be updated soon.</p>
+    <form id="registrationForm">
+
+      <div class="form-group">
+        <label>পূর্ণ নাম *</label>
+        <input type="text" name="name"
+        placeholder="আপনার নাম লিখুন" required>
+      </div>
+
+      <div class="form-group">
+        <label>SSC Batch *</label>
+        <select name="batch" required>
+          <option value="">ব্যাচ নির্বাচন করুন</option>
+          <script>
+            for(let year=2000; year<=2026; year++){
+              document.write(
+                `<option value="${year}">${year}</option>`
+              );
+            }
+          </script>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>মোবাইল নম্বর *</label>
+        <input type="tel" name="phone"
+        placeholder="01XXXXXXXXX"
+        pattern="01[0-9]{9}" required>
+      </div>
+
+      <div class="form-group">
+        <label>ইমেইল (ঐচ্ছিক)</label>
+        <input type="email" name="email"
+        placeholder="example@gmail.com">
+      </div>
+
+      <div class="form-group">
+        <label>বর্তমান ঠিকানা *</label>
+        <textarea name="address"
+        placeholder="আপনার ঠিকানা লিখুন"
+        required></textarea>
+      </div>
+
+      <button type="submit" class="submit-btn">
+        Submit Registration
+      </button>
+
+      <p class="note">
+        * চিহ্নিত তথ্যগুলো পূরণ করা বাধ্যতামূলক।
+      </p>
+
+    </form>
   </div>
 </section>
 
 <footer>
   <p>© 2027 Sepaipara High School</p>
-  <p>All Rights Reserved.</p>
+  <p>Alumni Reunion & Picnic 2027</p>
 </footer>
+
+<script>
+document.getElementById("registrationForm")
+.addEventListener("submit", function(event) {
+  event.preventDefault();
+  alert("Registration form demo successful! Database connection will be added next.");
+});
+</script>
 
 </body>
 </html>
