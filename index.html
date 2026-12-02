@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="bn">
 <head>
@@ -7,146 +6,31 @@
 <title>Sepaipara High School - Picnic 2027</title>
 
 <style>
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-body {
-  font-family: Arial, sans-serif;
-  background: #f4f7fb;
-  color: #183047;
-}
-
-header {
-  background: #146c78;
-  color: white;
-  text-align: center;
-  padding: 25px 12px;
-}
-
-.logo {
-  font-size: 40px;
-}
-
-header h1 {
-  font-size: 24px;
-  margin: 8px;
-}
-
-nav {
-  background: white;
-  padding: 15px 5px;
-  text-align: center;
-}
-
-nav a {
-  color: #146c78;
-  text-decoration: none;
-  margin: 0 8px;
-  font-weight: bold;
-}
-
-.hero {
-  background: linear-gradient(135deg,#146c78,#183e68);
-  color: white;
-  text-align: center;
-  padding: 65px 18px;
-}
-
-.hero h2 {
-  font-size: 32px;
-  margin-bottom: 18px;
-}
-
-.hero p {
-  line-height: 1.8;
-}
-
-.btn {
-  display: inline-block;
-  background: #ffc857;
-  color: #183047;
-  padding: 14px 25px;
-  border: none;
-  border-radius: 8px;
-  text-decoration: none;
-  font-weight: bold;
-  margin-top: 20px;
-  cursor: pointer;
-}
-
-section {
-  padding: 35px 15px;
-  text-align: center;
-}
-
-section h2 {
-  color: #146c78;
-  margin-bottom: 22px;
-}
-
-.card {
-  background: white;
-  max-width: 480px;
-  margin: auto;
-  padding: 25px 18px;
-  border-radius: 13px;
-  box-shadow: 0 3px 15px #00000012;
-}
-
-.form-group {
-  text-align: left;
-  margin-bottom: 17px;
-}
-
-.form-group label {
-  display: block;
-  margin-bottom: 7px;
-  font-weight: bold;
-}
-
-.form-group input,
-.form-group select,
-.form-group textarea {
-  width: 100%;
-  padding: 13px;
-  border: 1px solid #ccd5dd;
-  border-radius: 7px;
-  font-size: 16px;
-  background: white;
-}
-
-.form-group textarea {
-  min-height: 85px;
-}
-
-.submit-btn {
-  width: 100%;
-  background: #146c78;
-  color: white;
-  padding: 15px;
-  border: none;
-  border-radius: 8px;
-  font-size: 17px;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-.note {
-  font-size: 13px;
-  color: #667;
-  margin-top: 12px;
-  line-height: 1.6;
-}
-
-footer {
-  background: #183047;
-  color: white;
-  text-align: center;
-  padding: 22px 10px;
-}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f4f7fb;color:#183047}
+header{background:#146c78;color:white;text-align:center;padding:25px 12px}
+.logo{font-size:40px}
+header h1{font-size:24px;margin:8px}
+nav{background:white;padding:15px 5px;text-align:center}
+nav a{color:#146c78;text-decoration:none;margin:0 8px;font-weight:bold}
+.hero{background:linear-gradient(135deg,#146c78,#183e68);color:white;text-align:center;padding:65px 18px}
+.hero h2{font-size:32px;margin-bottom:18px}
+.hero p{line-height:1.8}
+.btn{display:inline-block;background:#ffc857;color:#183047;padding:14px 25px;border:0;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:20px;cursor:pointer}
+section{padding:35px 15px;text-align:center}
+section h2{color:#146c78;margin-bottom:22px}
+.card{background:white;max-width:480px;margin:auto;padding:25px 18px;border-radius:13px;box-shadow:0 3px 15px #00000012}
+.form-group{text-align:left;margin-bottom:17px}
+.form-group label{display:block;margin-bottom:7px;font-weight:bold}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:13px;border:1px solid #ccd5dd;border-radius:7px;font-size:16px;background:white}
+.form-group textarea{min-height:85px}
+.submit-btn{width:100%;background:#146c78;color:white;padding:15px;border:0;border-radius:8px;font-size:17px;font-weight:bold;cursor:pointer}
+.note{font-size:13px;color:#667;margin-top:12px;line-height:1.6}
+footer{background:#183047;color:white;text-align:center;padding:22px 10px}
+#status{margin-top:12px;line-height:1.5}
+#adminPanel{display:none}
+.record{padding:12px;border-bottom:1px solid #ddd;text-align:left;overflow-wrap:anywhere}
+button:disabled{opacity:.6}
 </style>
 </head>
 
@@ -167,24 +51,14 @@ footer {
 
 <div class="hero" id="home">
   <h2>Welcome Back Alumni!</h2>
-  <p>
-    পুরোনো স্মৃতি, নতুন আনন্দ<br>
-    একসাথে মিলিত হই আমাদের প্রিয় স্কুলে।
-  </p>
-  <a href="#registration" class="btn">
-    Registration Now
-  </a>
+  <p>পুরোনো স্মৃতি, নতুন আনন্দ<br>একসাথে মিলিত হই আমাদের প্রিয় স্কুলে।</p>
+  <a href="#registration" class="btn">Registration Now</a>
 </div>
 
 <section id="about">
   <h2>About Our School</h2>
   <div class="card">
-    <p>
-      Welcome to Sepaipara High School.
-      আমাদের প্রিয় স্কুলের সকল প্রাক্তন
-      শিক্ষার্থীদের নিয়ে আয়োজন হতে যাচ্ছে
-      Alumni Reunion & Picnic 2027।
-    </p>
+    <p>Welcome to Sepaipara High School. আমাদের প্রিয় স্কুলের সকল প্রাক্তন শিক্ষার্থীদের নিয়ে আয়োজন হতে যাচ্ছে Alumni Reunion & Picnic 2027।</p>
   </div>
 </section>
 
@@ -200,59 +74,65 @@ footer {
 
 <section id="registration">
   <h2>🎓 Alumni Registration</h2>
-
   <div class="card">
     <form id="registrationForm">
-
       <div class="form-group">
         <label>পূর্ণ নাম *</label>
-        <input type="text" name="name"
-        placeholder="আপনার নাম লিখুন" required>
+        <input type="text" name="name" placeholder="আপনার নাম লিখুন" minlength="2" maxlength="80" required>
       </div>
 
       <div class="form-group">
         <label>SSC Batch *</label>
         <select name="batch" required>
           <option value="">ব্যাচ নির্বাচন করুন</option>
-          <script>
-            for(let year=2000; year<=2026; year++){
-              document.write(
-                `<option value="${year}">${year}</option>`
-              );
-            }
-          </script>
         </select>
       </div>
 
       <div class="form-group">
         <label>মোবাইল নম্বর *</label>
-        <input type="tel" name="phone"
-        placeholder="01XXXXXXXXX"
-        pattern="01[0-9]{9}" required>
+        <input type="tel" name="phone" placeholder="01XXXXXXXXX" pattern="01[0-9]{9}" required>
       </div>
 
       <div class="form-group">
         <label>ইমেইল (ঐচ্ছিক)</label>
-        <input type="email" name="email"
-        placeholder="example@gmail.com">
+        <input type="email" name="email" maxlength="120" placeholder="example@gmail.com">
       </div>
 
       <div class="form-group">
         <label>বর্তমান ঠিকানা *</label>
-        <textarea name="address"
-        placeholder="আপনার ঠিকানা লিখুন"
-        required></textarea>
+        <textarea name="address" minlength="3" maxlength="300" placeholder="আপনার ঠিকানা লিখুন" required></textarea>
       </div>
 
-      <button type="submit" class="submit-btn">
-        Submit Registration
-      </button>
-
-      <p class="note">
-        * চিহ্নিত তথ্যগুলো পূরণ করা বাধ্যতামূলক।
-      </p>
-
+      <button type="submit" class="submit-btn" id="submitBtn">Submit Registration</button>
+      <p id="status" role="status"></p>
+      <p class="note">* চিহ্নিত তথ্যগুলো পূরণ করা বাধ্যতামূলক।</p>
     </form>
+  </div>
+</section>
+
+<section id="admin">
+  <h2>🔐 Admin Login</h2>
+  <div class="card">
+    <form id="adminLoginForm">
+      <div class="form-group">
+        <label>Admin Email</label>
+        <input type="email" id="adminEmail" required>
+      </div>
+      <div class="form-group">
+        <label>Admin Password</label>
+        <input type="password" id="adminPassword" required>
+      </div>
+      <button class="submit-btn" type="submit">Admin Login</button>
+      <p id="adminStatus" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section id="adminPanel">
+  <h2>📋 Registration List</h2>
+  <div class="card">
+    <button class="submit-btn" id="logoutBtn">Admin Logout</button>
+    <div id="registrationList"></div>
   </div>
 </section>
 
@@ -261,11 +141,160 @@ footer {
   <p>Alumni Reunion & Picnic 2027</p>
 </footer>
 
-<script>
-document.getElementById("registrationForm")
-.addEventListener("submit", function(event) {
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+
+import {
+  getAuth,
+  signInAnonymously,
+  signInWithEmailAndPassword,
+  signOut,
+  onAuthStateChanged
+} from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
+
+import {
+  getDatabase,
+  ref,
+  push,
+  set,
+  get
+} from "https://www.gstatic.com/firebasejs/13.4.0/firebase-database.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyBvc3DK9w7QI8gpw0wntzY__eNU6wXKnvs",
+  authDomain: "sepaipara-high-school.firebaseapp.com",
+  databaseURL: "https://sepaipara-high-school-default-rtdb.firebaseio.com",
+  projectId: "sepaipara-high-school",
+  storageBucket: "sepaipara-high-school.firebasestorage.app",
+  messagingSenderId: "627427414138",
+  appId: "1:627427414138:web:941b658e005947e81c2bc3"
+};
+
+const ADMIN_UID = "SgU99wgpSqaldZ82420ibeUriI12";
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getDatabase(app);
+
+const batchSelect = document.querySelector('[name="batch"]');
+for (let year = 2000; year <= 2026; year++) {
+  const option = document.createElement("option");
+  option.value = String(year);
+  option.textContent = String(year);
+  batchSelect.appendChild(option);
+}
+
+const status = document.getElementById("status");
+const submitBtn = document.getElementById("submitBtn");
+let authReady = false;
+
+const authSetup = signInAnonymously(auth)
+  .then(() => { authReady = true; })
+  .catch(error => {
+    status.textContent = "সংযোগ করা যায়নি। পেজ রিফ্রেশ করে আবার চেষ্টা করো।";
+    console.error(error);
+  });
+
+document.getElementById("registrationForm").addEventListener("submit", async (event) => {
   event.preventDefault();
-  alert("Registration form demo successful! Database connection will be added next.");
+  submitBtn.disabled = true;
+  status.textContent = "তথ্য জমা হচ্ছে...";
+
+  try {
+    await authSetup;
+    if (!auth.currentUser) throw new Error("Authentication unavailable");
+
+    const form = event.currentTarget;
+    const data = {
+      name: form.name.value.trim(),
+      batch: form.batch.value,
+      phone: form.phone.value.trim(),
+      email: form.email.value.trim(),
+      address: form.address.value.trim()
+    };
+
+    const newRegistration = push(ref(db, "registrations"));
+    await set(newRegistration, data);
+
+    form.reset();
+    status.textContent = "রেজিস্ট্রেশন সফল হয়েছে! ধন্যবাদ।";
+  } catch (error) {
+    console.error(error);
+    status.textContent = "রেজিস্ট্রেশন হয়নি। Firebase Rules ও সংযোগ পরীক্ষা করতে হবে।";
+  } finally {
+    submitBtn.disabled = false;
+  }
+});
+
+document.getElementById("adminLoginForm").addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const adminStatus = document.getElementById("adminStatus");
+  adminStatus.textContent = "লগইন হচ্ছে...";
+
+  try {
+    const email = document.getElementById("adminEmail").value.trim();
+    const password = document.getElementById("adminPassword").value;
+    await signInWithEmailAndPassword(auth, email, password);
+  } catch (error) {
+    console.error(error);
+    adminStatus.textContent = "লগইন হয়নি। ইমেইল ও পাসওয়ার্ড পরীক্ষা করো।";
+  }
+});
+
+onAuthStateChanged(auth, async (user) => {
+  const panel = document.getElementById("adminPanel");
+  const list = document.getElementById("registrationList");
+
+  if (user && user.uid === ADMIN_UID) {
+    panel.style.display = "block";
+    list.textContent = "তথ্য লোড হচ্ছে...";
+
+    try {
+      const snapshot = await get(ref(db, "registrations"));
+      list.replaceChildren();
+
+      if (!snapshot.exists()) {
+        list.textContent = "এখনো কোনো Registration জমা হয়নি।";
+        return;
+      }
+
+      snapshot.forEach(child => {
+        const record = child.val();
+        const item = document.createElement("div");
+        item.className = "record";
+
+        const details = [
+          "নাম: " + (record.name || ""),
+          "SSC Batch: " + (record.batch || ""),
+          "মোবাইল: " + (record.phone || ""),
+          "ইমেইল: " + (record.email || ""),
+          "ঠিকানা: " + (record.address || "")
+        ];
+
+        details.forEach(line => {
+          const p = document.createElement("p");
+          p.textContent = line;
+          item.appendChild(p);
+        });
+
+        list.appendChild(item);
+      });
+    } catch (error) {
+      console.error(error);
+      list.textContent = "তথ্য দেখা যায়নি। Admin UID ও Database Rules পরীক্ষা করো।";
+    }
+  } else {
+    panel.style.display = "none";
+  }
+});
+
+document.getElementById("logoutBtn").addEventListener("click", async () => {
+  try {
+    await signOut(auth);
+    await signInAnonymously(auth);
+  } catch (error) {
+    console.error(error);
+  }
 });
 </script>
 
